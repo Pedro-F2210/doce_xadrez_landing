@@ -123,6 +123,111 @@ section h2 {
     margin-bottom: 1rem;
 }
 
+.section-label {
+    color: var(--cor-caramelo);
+}
+
+.about-text > h2::after {
+    content: "";
+    display: block;
+    width: 615px;
+    height: 3px;
+    background-color: var(--cor-caramelo);
+    margin: 12px 0px;
+    border-radius: 2px;
+}
+
+/* Contentor principal (coloca os dois blocos lado a lado) */
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+/* Coluna da esquerda */
+.about-text {
+  flex: 1 1 450px;
+}
+
+.about-text p {
+  line-height: 1.6;
+  margin: 1rem 0px;
+  font-style: italic;
+}
+
+.about-text p > span {
+  color: #e09f3e;
+  font-weight: 700;
+}
+
+
+/* Cartão da direita (avaliação) */
+.rating {
+  flex: 1 1 320px;
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 4px solid #c88a36; /* Tom dourado da sua linha */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.rating-score {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.stars {
+  color: #e09f3e; /* Cor dourada para as estrelas */
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+}
+
+.source {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: normal;
+}
+
+.rating blockquote {
+  margin: 0 0 1rem 0;
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--cor-castanho, #3b2818);
+}
+
+.review-author {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  color: #555;
+}
+
+/* Link estilizado como botão discreto */
+.rating a {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--cor-castanho, #3b2818);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+  transition: opacity 0.2s ease;
+}
+
+.rating a:hover {
+  opacity: 0.7;
+}
+
+
 .ementa-header > span {
   letter-spacing: normal;
   color: var(--cor-caramelo);
@@ -136,7 +241,7 @@ section h2 {
     content: "";
     
     display: block;
-    width: 240px;
+    width: 235px;
     height: 3px;
     background-color: var(--cor-caramelo);
     margin: 12px 0px;
@@ -157,6 +262,7 @@ section h2 {
     color: var(--cor-creme);
     text-shadow: 0 2px 8px rgba(0,0,0,0.7);
     border: 2px solid var(--cor-caramelo);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 #imagem-card1 {
@@ -232,6 +338,9 @@ footer {
     background-color: var(--cor-castanho);
     color: var(--cor-creme);
     text-align: center;
+    position: relative;
+    z-index: 1; 
+    box-shadow: 0 -8px 15px rgba(0, 0, 0, 0.35);
 }
 
 .footer-logo {
