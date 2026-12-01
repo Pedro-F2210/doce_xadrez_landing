@@ -391,12 +391,84 @@ footer {
 
 footer p {
     margin-bottom: 1.5rem;
+    font-style: italic;
 }
 
 .copyright {
     font-size: 0.8rem;
     opacity: 0.7;
     margin-bottom: 0;
+}
+
+#tel {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 424px) {
+    section h2 {
+      font-size: 1.6rem;
+    }
+
+    p {
+      font-size: 13px;
+    }
+
+    .ementa-header > span,
+    .visite-header > span,
+    .about-text p > span {
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 1rem 1rem;
+      text-align: center; /* Centra h1, h2 e p de uma só vez */
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      -webkit-text-stroke: 0.2px var(--cor-castanho);
+    }
+
+    .hero h2 {
+      font-size: 1.2rem;
+      -webkit-text-stroke: 0.2px black;
+      font-weight: 600;
+    }
+
+    #botoes {
+      margin: 20px 0px 0px 0px;
+    }
+
+    #visite-nos {
+      margin-bottom: 10px;
+      margin-right: 0;
+    }
+
+    #botoes .btn {
+      width: 100%;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 12px;
+      margin: 10px 0;
+    }
+
+    .copyright {
+      font-size: 10px;
+    }
+
+    .visite-header > h2::after {
+      width: 120px;
+    }
+
+    .ementa-header > h2::after {
+      width: 190px;
+    }
+
+    .about-text > h2::after {
+      max-width: 255px;
+    }
 }
 
 @media (min-width: 425px) {
@@ -430,3 +502,4 @@ footer p {
         font-size: 3.5rem;
     }
 }
+
