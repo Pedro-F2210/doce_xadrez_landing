@@ -114,6 +114,10 @@ header {
   margin: 10px 0px 0px 0px;
 }
 
+#visite-nos {
+  margin-right: 6px;
+}
+
 section {
     padding: 4rem 1rem;
 }
@@ -130,7 +134,8 @@ section h2 {
 .about-text > h2::after {
     content: "";
     display: block;
-    width: 615px;
+    width: 100%;
+    max-width: 615px;
     height: 3px;
     background-color: var(--cor-caramelo);
     margin: 12px 0px;
@@ -305,7 +310,7 @@ section h2 {
     color: rgb(255, 238, 193);
 }
 
-.placeholder-badge {
+.placeholder-badge-top {
     display: inline-block;
     padding: 0.35rem 0.7rem;
     border: 1px dashed var(--cor-creme);
@@ -315,11 +320,39 @@ section h2 {
     font-size: 0.8rem;
 }
 
+.placeholder-badge {
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
+    border: 1px dashed var(--cor-castanho);
+    border-radius: 6px;
+    background-color: rgba(200, 138, 75, 0.08);
+    color: var(--cor-castanho);
+    font-size: 0.8rem;
+}
+
 .visite-info {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1rem;
     margin-top: 2rem;
+}
+
+.visite-header > span {
+    color: var(--cor-caramelo);
+}
+
+.visite-header > h2::after {
+    content: "";
+    display: block;
+    width: 150px;
+    height: 3px;
+    background-color: var(--cor-caramelo);
+    margin: 12px 0px;
+    border-radius: 2px;
+}
+
+.visite-header > p {
+    font-style: italic;
 }
 
 .info-card {
@@ -389,4 +422,8 @@ footer p {
     header > img {
       width: 110px;
     }
+
+    .footer-logo {
+      width: 100px;
+    } 
 }
