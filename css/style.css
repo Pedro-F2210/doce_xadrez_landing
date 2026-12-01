@@ -30,6 +30,10 @@ html {
     scroll-behavior: smooth;
 }
 
+header img {
+    width: 140px;
+}
+
 body {
     background-color: var(--cor-creme);
     color: var(--cor-castanho);
@@ -54,18 +58,31 @@ img {
 
 header {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: space-between;
     padding: 1rem;
+    color: var(--cor-creme);
 }
 
 .hero {
     padding: 4rem 1rem;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('../assets/images/hero_pastelaria.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .hero h1 {
     font-size: 2.5rem;
     margin-bottom: 1rem;
+    -webkit-text-stroke: 0.5px #3E2723;text-shadow: 4px 4px 8px rgba(4, 8, 4, 5.4);
+}
+
+.hero h2 {
+    font-weight: 500;
+    -webkit-text-stroke: 0.2px #3E2723;
+    text-shadow: 4px 4px 8px rgba(4, 8, 4, 5.4);
 }
 
 .hero p {
@@ -73,9 +90,10 @@ header {
 }
 
 .btn {
+    border: 1px solid #E5B77F;
     display: inline-block;
     padding: 0.75rem 1.25rem;
-    border-radius: 8px;
+    border-radius: 10px;
     background-color: var(--cor-caramelo);
     color: var(--cor-creme);
     font-weight: 600;
@@ -84,6 +102,10 @@ header {
 
 .btn:hover {
     opacity: 0.85;
+}
+
+#botoes {
+  margin: 10px 0px 0px 0px;
 }
 
 section {
@@ -156,6 +178,21 @@ footer {
     text-align: center;
 }
 
+.footer-logo {
+    width: 140px;
+    margin: 0 auto 1.5rem;
+}
+
+footer p {
+    margin-bottom: 1.5rem;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    margin-bottom: 0;
+}
+
 @media (min-width: 768px) {
 
     header {
@@ -163,7 +200,7 @@ footer {
     }
 
     .hero {
-        padding: 6rem 2rem;
+        padding: 3rem 2rem;
     }
 
     section {
@@ -180,5 +217,11 @@ footer {
 
     .hero h1 {
         font-size: 3.5rem;
+    }
+}
+
+@media (min-width: 425px) {
+    header > img {
+      width: 110px;
     }
 }
