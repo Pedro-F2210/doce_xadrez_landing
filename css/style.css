@@ -76,7 +76,8 @@ header {
 .hero h1 {
     font-size: 2.5rem;
     margin-bottom: 1rem;
-    -webkit-text-stroke: 0.5px #3E2723;text-shadow: 4px 4px 8px rgba(4, 8, 4, 5.4);
+    -webkit-text-stroke: 0.5px #3E2723;
+    text-shadow: 4px 4px 8px rgba(4, 8, 4, 5.4);
 }
 
 .hero h2 {
@@ -117,6 +118,26 @@ section h2 {
     margin-bottom: 1rem;
 }
 
+.ementa-header > span {
+  letter-spacing: normal;
+  color: var(--cor-caramelo);
+}
+
+.ementa-header > p {
+  font-style: italic;
+}
+
+.ementa-header > h2::after {
+    content: "";
+    
+    display: block;
+    width: 240px;
+    height: 3px;
+    background-color: var(--cor-caramelo);
+    margin: 12px 0px;
+    border-radius: 2px;
+}
+
 .ementa-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -126,30 +147,60 @@ section h2 {
 
 .ementa-card {
     padding: 1.5rem;
-    background-color: #FFFFFF;
     border: 1px solid rgba(62, 39, 35, 0.15);
     border-radius: 12px;
+    color: var(--cor-creme);
+    text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    border: 2px solid var(--cor-caramelo);
 }
+
+#imagem-card1 {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../assets/images/bolos_tradicionais.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#imagem-card2 {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../assets/images/pequeno_almoco.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#imagem-card3 {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../assets/images/cafe.jpg');
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+#imagem-card4 {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../assets/images/bolo_aniversario.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 
 .ementa-card h3 {
     margin-bottom: 0.75rem;
+    color: #ffffff;
+    text-shadow: 2px 4px 8px rgba(4, 8, 4, 5.4);
 }
 
 .ementa-card p {
     margin-bottom: 1rem;
-}
-
-.ementa-card.destaque {
-    border: 2px solid var(--cor-caramelo);
+    color: rgb(255, 238, 193);
 }
 
 .placeholder-badge {
     display: inline-block;
     padding: 0.35rem 0.7rem;
-    border: 1px dashed var(--cor-caramelo);
+    border: 1px dashed var(--cor-creme);
     border-radius: 6px;
     background-color: rgba(200, 138, 75, 0.08);
-    color: var(--cor-castanho);
+    color: var(--cor-creme);
     font-size: 0.8rem;
 }
 
